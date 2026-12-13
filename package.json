@@ -1,6 +1,6 @@
 {
   "name": "int-codec",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "A highly optimized, bidirectional encoder/decoder for standard Numbers and BigInts.",
   "author": "soso tsertsvadze",
   "license": "MIT",
